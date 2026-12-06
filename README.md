@@ -165,8 +165,26 @@ More screenshots, including the validation tests: [docs/screenshots](docs/screen
 
 ## AI tools used
 
-- **Claude (Anthropic)** helped plan the project steps, draft the starter code (`download_data.py`, `features.py`, `preprocess.py`, `train.py`, `app.py`), suggest chart observations, and draft this README and the dataset documentation.
-- We ran all the code ourselves, checked the outputs and results, and are responsible for the final project. *(Edit this section to describe exactly what you wrote, changed or checked yourselves.)*
+**Claude (Anthropic)**, an AI assistant, was used as a guide throughout the project. It helped us:
+
+- plan the project steps after our proposal was approved,
+- choose the 5 mm rain threshold and the time-based train/validation/test split,
+- draft the starter code (`download_data.py`, `features.py`, `preprocess.py`, `train.py`, `app.py`) and the notebook cells,
+- explain errors we ran into (Python environment, Jupyter kernel, Git and antivirus issues),
+- draft the chart observations, this README and the dataset documentation.
+
+**What we did ourselves:**
+
+- Installed and set up Python, VS Code, Git, GitHub and the project environment on our own laptop.
+- Created the GitHub repository, added Umas-as as a collaborator, and committed and pushed every step of the work.
+- Ran every script and notebook cell ourselves: downloaded the dataset, explored it, preprocessed it, and trained and compared the models.
+- Checked every output against what was expected (5,479 records, no missing values, the 61% / 39% class balance, and the model results tables).
+- Fixed the problems we met along the way, such as a duplicate Python environment, the Jupyter kernel selection, the Git author name and a rejected push.
+- Ran and tested the app, including the validation tests, and took all the screenshots in `docs/screenshots`.
+- Deployed the app on Streamlit Community Cloud and tested it online.
+- Reviewed the chart observations and documentation and checked that they match our real results.
+
+We understand each part of the code, data, model and results, and we take responsibility for the final project.
 
 ## Data credit
 
