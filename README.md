@@ -2,7 +2,7 @@
 
 A web app that predicts whether Cabadbaran City will get **significant rain (5 mm or more) tomorrow**, so students, commuters and residents can prepare earlier.
 
-**Live app:** <https://cabadbaran-rainfall-prediction-yjymkwsfj3dtk2mgxqsxyb.streamlit.app>
+**Live app:** <https://cabadbaran-rain.streamlit.app>
 
 **Members:** Nilbert T. Matienza and Art Florence T. Umas-as — BSCpE-2, CKUL3
 **Course:** CpE Elective 1 (Applied Machine Learning and Software Development), 1st Semester A.Y. 2026–2027
