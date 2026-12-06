@@ -1,0 +1,6 @@
+model,accuracy,precision,recall,f1,roc_auc
+Baseline: most common class,0.6219,0.0,0.0,0.0,
+Baseline: same as today,0.6767,0.5725,0.5725,0.5725,
+Logistic Regression,0.6932,0.6066,0.5362,0.5692,0.7187
+Random Forest,0.6767,0.5685,0.6014,0.5845,0.7125
+XGBoost,0.6575,0.5419,0.6087,0.5734,0.7101

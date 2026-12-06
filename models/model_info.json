@@ -1,0 +1,27 @@
+{
+  "model_name": "XGBoost",
+  "features": [
+    "temperature_2m_mean",
+    "relative_humidity_2m_mean",
+    "dew_point_2m_mean",
+    "pressure_msl_mean",
+    "cloud_cover_mean",
+    "wind_speed_10m_mean",
+    "wind_dir_sin",
+    "wind_dir_cos",
+    "rain_today_mm",
+    "rain_yesterday_mm",
+    "month_sin",
+    "month_cos"
+  ],
+  "rain_threshold_mm": 5.0,
+  "trained_on": "2010-2023",
+  "tested_on": "2024",
+  "test_metrics": {
+    "accuracy": 0.658,
+    "precision": 0.542,
+    "recall": 0.609,
+    "f1": 0.573,
+    "roc_auc": 0.71
+  }
+}
